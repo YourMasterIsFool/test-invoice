@@ -757,6 +757,8 @@ async function generatePDF() {
       },
     };
 
+    //console.log contohh
+
     // Generate PDF
     const element = document.getElementById("invoice-print-area");
     if (!element) {
